@@ -22,7 +22,7 @@ def main(argv=None):
     logs.add_argument("-f", "--follow", action="store_true", help="follow log output")
 
     args = parser.parse_args(argv)
-    compose_file = args.file.expanduser().resolve()
+    compose_file = args.file.expanduser().absolute()
     if not compose_file.is_file():
         parser.error(f"Compose file does not exist or is not a file: {args.file}")
 
