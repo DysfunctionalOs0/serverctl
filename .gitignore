@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local worlds, private bindings, transfers and backup material
+*.zip
+*.tar
+*.tar.gz
+*.local.json
+.serverctl/
+archives/
+backups/
+secrets/
+saves/
+mods/
+config/
